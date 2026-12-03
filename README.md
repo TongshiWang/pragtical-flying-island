@@ -49,17 +49,17 @@ Every visual domain in Flying Island can be toggled independently from **Tools >
 
 ## Platform Compatibility
 
-Tested on **Pragtical 3.15.0-jit** (`mod-version: 3`) on **Windows 11 only**.
+Tested on **Pragtical 3.15.0-jit** (`mod-version: 3`, live desktop GUI on **Windows 11**) and **Pragtical 3.16.0-jit** (headless `SDL_VIDEODRIVER=dummy` verification on **Linux `Ubuntu 24.04` WSL2**).
 
-| Feature | Windows 11 (Verified) | Linux (Untested) | macOS (Untested) |
+| Feature | Windows 11 (Verified) | Linux (`Ubuntu 24.04` WSL2) | macOS (Untested) |
 | :--- | :---: | :---: | :---: |
-| Flying Island Dark color scheme | Verified | Expected (Untested) | Expected (Untested) |
-| JetBrains 2023+ SVG icons (Tree & Tabs) | Verified | Expected (Untested) | Expected (Untested) |
-| Floating rounded islands & pill tabs | Verified | Expected (Untested) | Expected (Untested) |
-| Window opacity (`system.set_window_opacity`) | Verified | Untested (depends on WM/compositor) | Expected (Untested) |
+| Flying Island Dark color scheme | Verified (GUI) | Verified (Headless Render) | Expected (Untested) |
+| JetBrains 2023+ SVG icons (Tree & Tabs) | Verified (GUI) | Verified (All 131 SVGs `16x16`) | Expected (Untested) |
+| Floating rounded islands & pill tabs | Verified (GUI) | Verified (Headless Render) | Expected (Untested) |
+| Window opacity (`system.set_window_opacity`) | Verified (GUI) | Untested interactively (depends on WM/compositor) | Expected (Untested) |
 | Native DWM Acrylic / Mica / Tabbed blur | Verified on Windows 11 | Skipped cleanly (by platform check) | Skipped cleanly (by platform check) |
 
-> **Platform Verification Notice**: All automated checks and live desktop GUI captures were performed **exclusively on Windows 11**. **Windows 10, Linux, and macOS have NOT been verified on real machines.**
+> **Platform Verification Notice**: Live desktop GUI captures and native DWM blur were verified on **Windows 11**; on **Linux (`Ubuntu 24.04` WSL2)**, theme loading, all 131 SVG icons (`16x16`), layout/draw, and clean Win32 DWM FFI skip passed under `SDL_VIDEODRIVER=dummy`. **Interactive Linux desktop compositor transparency, Windows 10, and macOS have NOT been verified on real hardware.**
 
 ---
 

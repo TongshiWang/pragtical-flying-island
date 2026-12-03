@@ -48,17 +48,17 @@ Flying Island 的每一个视觉领域都可以单独开关，可在 **工具 > 
 
 ## 兼容性
 
-已于 **Windows 11** 上的 **Pragtical 3.15.0-jit**（`mod-version: 3`）实机验收通过。
+已在 **Windows 11**（**Pragtical 3.15.0-jit**，真实桌面 GUI）及 **Linux `Ubuntu 24.04` WSL2**（**Pragtical 3.16.0-jit**，`SDL_VIDEODRIVER=dummy` 无头测试）上完成 `mod-version: 3` 实测。
 
-| 功能项 | Windows 11（已实机验收） | Linux（未实机验证） | macOS（未实机验证） |
+| 功能项 | Windows 11（已实机验收） | Linux（`Ubuntu 24.04` WSL2 无头实测） | macOS（未实机验证） |
 | :--- | :---: | :---: | :---: |
-| Flying Island Dark 配色主题 | 已实机通过 | 理论上兼容（未实机验证） | 理论上兼容（未实机验证） |
-| JetBrains 2023+ SVG 图标（文件树 + 标签页） | 已实机通过 | 理论上兼容（未实机验证） | 理论上兼容（未实机验证） |
-| 圆角浮岛与胶囊标签 UI | 已实机通过 | 理论上兼容（未实机验证） | 理论上兼容（未实机验证） |
-| 窗口不透明度（`system.set_window_opacity`） | 已实机通过 | 未实机验证（视桌面合成器而定） | 理论上兼容（未实机验证） |
-| Win11 DWM Acrylic / Mica / Tabbed 模糊 | Windows 11 原生支持并已实测 | 按平台条件自动跳过（未实测） | 按平台条件自动跳过（未实测） |
+| Flying Island Dark 配色主题 | 已实机通过（GUI） | 已实测通过（无头渲染） | 理论上兼容（未实机验证） |
+| JetBrains 2023+ SVG 图标（文件树 + 标签页） | 已实机通过（GUI） | 已实测通过（全 131 枚 SVG `16x16`） | 理论上兼容（未实机验证） |
+| 圆角浮岛与胶囊标签 UI | 已实机通过（GUI） | 已实测通过（无头渲染） | 理论上兼容（未实机验证） |
+| 窗口不透明度（`system.set_window_opacity`） | 已实机通过（GUI） | 未进行交互式桌面实测（视合成器而定） | 理论上兼容（未实机验证） |
+| Win11 DWM Acrylic / Mica / Tabbed 模糊 | Windows 11 原生支持并已实测 | 按平台条件安全跳过（已实测） | 按平台条件自动跳过（未实测） |
 
-> **平台实机验证说明**：本项目的所有自动化测试与真实桌面 GUI 验收均**仅在 Windows 11 实机完成**；**Windows 10、Linux 与 macOS 均未经真机验证**。
+> **平台实机验证说明**：真实桌面 GUI 截图与 DWM 模糊效果在 **Windows 11** 实机验收；**Linux（`Ubuntu 24.04` WSL2）** 已在 `SDL_VIDEODRIVER=dummy` 下实测通过配色、全部 131 枚 SVG 图标渲染、浮岛排版及 Win32 FFI 跳过逻辑。**Linux 真实桌面透明度、Windows 10 与 macOS 尚未在物理桌面真机验证。**
 
 ---
 
