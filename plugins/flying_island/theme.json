@@ -359,6 +359,39 @@
         },
         "file_vercel": {
             "iconPath": "./icons/vercel.svg"
+        },
+        "file_word": {
+            "iconPath": "./icons/word_dark.svg"
+        },
+        "file_word_macro": {
+            "iconPath": "./icons/wordMacro_dark.svg"
+        },
+        "file_word_template": {
+            "iconPath": "./icons/wordTemplate_dark.svg"
+        },
+        "file_word_template_macro": {
+            "iconPath": "./icons/wordTemplateMacro_dark.svg"
+        },
+        "file_rtf": {
+            "iconPath": "./icons/rtf_dark.svg"
+        },
+        "file_odt": {
+            "iconPath": "./icons/odt_dark.svg"
+        },
+        "file_wps": {
+            "iconPath": "./icons/wps_dark.svg"
+        },
+        "file_powerpoint": {
+            "iconPath": "./icons/powerpoint_dark.svg"
+        },
+        "file_slideshow": {
+            "iconPath": "./icons/slideshow_dark.svg"
+        },
+        "file_odp": {
+            "iconPath": "./icons/odp_dark.svg"
+        },
+        "file_pdf": {
+            "iconPath": "./icons/pdf_dark.svg"
         }
     },
     "file": "file_text",
@@ -619,6 +652,22 @@
         "c3i": "file_c3Interface",
         "c3l": "file_c3Library",
         "v": "file_vlang",
-        "vsh": "file_vlang"
+        "vsh": "file_vlang",
+        "docx": "file_word",
+        "doc": "file_word",
+        "docm": "file_word_macro",
+        "dotx": "file_word_template",
+        "dot": "file_word_template",
+        "dotm": "file_word_template_macro",
+        "rtf": "file_rtf",
+        "odt": "file_odt",
+        "wps": "file_wps",
+        "wpt": "file_wps",
+        "pptx": "file_powerpoint",
+        "ppt": "file_powerpoint",
+        "ppsx": "file_slideshow",
+        "pps": "file_slideshow",
+        "odp": "file_odp",
+        "pdf": "file_pdf"
     }
 }

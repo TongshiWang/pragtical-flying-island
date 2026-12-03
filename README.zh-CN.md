@@ -8,9 +8,9 @@
 
 > **改造来源 / Ported From**
 > - 本项目改造移植自 VS Code 主题与界面增强项目：**[am1dreaming/Flying-Island-dark-for-VS-code](https://github.com/am1dreaming/Flying-Island-dark-for-VS-code)**
-> - 图标资源来自：**[chadalen/vscode-jetbrains-icon-theme](https://github.com/chadalen/vscode-jetbrains-icon-theme)**（JetBrains 2023+ Dark SVG 图标集）
+> - 图标资源来自：**[chadalen/vscode-jetbrains-icon-theme](https://github.com/chadalen/vscode-jetbrains-icon-theme)**（120 枚 JetBrains 2023+ Dark SVG 图标）+ 11 枚配套 JetBrains 2023+ Dark 风格的 Office 文档、演示文稿与 PDF 自定义 SVG 图标
 
-为 [Pragtical](https://pragtical.dev/) 打造的 **Flying Island Dark** 视觉插件与配色主题（`mod-version: 3`），带来 JetBrains New UI 圆角浮岛布局、120 枚彩色 SVG 图标以及 Windows 11 原生透明模糊质感。
+为 [Pragtical](https://pragtical.dev/) 打造的 **Flying Island Dark** 视觉插件与配色主题（`mod-version: 3`），带来 JetBrains New UI 圆角浮岛布局、131 枚彩色 SVG 图标以及 Windows 11 原生透明模糊质感。
 
 <p align="center">
   <img src="docs/preview-translucent.png" alt="Flying Island Dark 半透明效果预览" width="95%" />
@@ -27,7 +27,7 @@
 Flying Island 的每一个视觉领域都可以单独开关，可在 **工具 > 设置 > 插件 > Flying Island** 或 **视图 > Flying Island** 中自由组合：
 
 - **JetBrains 2023+ Dark 彩色 SVG 图标**（`show_treeview_icons` / `show_tab_icons`）：
-  - 内置 120 个矢量 SVG 图标与 `theme.json` 映射规则（覆盖常见后缀、`CMakeLists.txt`、`Dockerfile`、`package.json`、`*.test.ts` 与特殊文件夹）。
+  - 内置 **131** 个矢量 SVG 图标（120 枚 JetBrains 2023+ Dark 原套图标 + 11 枚同风格 Office/演示/PDF 图标，覆盖 `.docx/.doc/.docm/.dot/.dotx/.dotm/.rtf/.odt/.wps/.wpt`、`.pptx/.ppt/.ppsx/.pps/.odp` 与 `.pdf`）及 `theme.json` 映射规则（覆盖常见后缀、`CMakeLists.txt`、`Dockerfile`、`package.json`、`*.test.ts` 与特殊文件夹）。
   - **文件树图标**与**标签栏图标**支持独立开关；即使关闭胶囊标签页，标签栏 SVG 图标依然可完美搭配原生标签页渲染。
 - **Floating Islands 圆角浮岛界面**（`island_style` 总开关 + 4 个独立子模块：`island_panels`、`pill_tabs`、`rounded_tree_rows`、`styled_toolbar`，以及 `island_radius` / `island_gap`）：
   - **圆角悬浮面板浮岛**（`island_panels`）：将文件树（`#191A1C`）与编辑区窗格（`#1E1F22`）框选为圆角悬浮浮岛（默认 `10px` 圆角、`4px` 间距）。
