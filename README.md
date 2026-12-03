@@ -49,15 +49,17 @@ Every visual domain in Flying Island can be toggled independently from **Tools >
 
 ## Platform Compatibility
 
-Tested on **Pragtical 3.15.0-jit** (`mod-version: 3`).
+Tested on **Pragtical 3.15.0-jit** (`mod-version: 3`) on **Windows 11 only**.
 
-| Feature | Windows 10 / 11 | Linux | macOS |
+| Feature | Windows 11 (Verified) | Linux (Untested) | macOS (Untested) |
 | :--- | :---: | :---: | :---: |
-| Flying Island Dark color scheme | Yes | Yes | Yes |
-| JetBrains 2023+ SVG icons (Tree & Tabs) | Yes | Yes | Yes |
-| Floating rounded islands & pill tabs | Yes | Yes | Yes |
-| Window opacity (`system.set_window_opacity`) | Yes | Depends on WM/compositor | Yes |
-| Native DWM Acrylic / Mica / Tabbed blur | Windows 11 | Skipped cleanly | Skipped cleanly |
+| Flying Island Dark color scheme | Verified | Expected (Untested) | Expected (Untested) |
+| JetBrains 2023+ SVG icons (Tree & Tabs) | Verified | Expected (Untested) | Expected (Untested) |
+| Floating rounded islands & pill tabs | Verified | Expected (Untested) | Expected (Untested) |
+| Window opacity (`system.set_window_opacity`) | Verified | Untested (depends on WM/compositor) | Expected (Untested) |
+| Native DWM Acrylic / Mica / Tabbed blur | Verified on Windows 11 | Skipped cleanly (by platform check) | Skipped cleanly (by platform check) |
+
+> **Platform Verification Notice**: All automated checks and live desktop GUI captures were performed **exclusively on Windows 11**. **Windows 10, Linux, and macOS have NOT been verified on real machines.**
 
 ---
 
